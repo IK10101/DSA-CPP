@@ -143,6 +143,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [0646-maximum-length-of-pair-chain](https://github.com/IK10101/DSA-CPP/tree/master/0646-maximum-length-of-pair-chain) |
 | [0721-accounts-merge](https://github.com/IK10101/DSA-CPP/tree/master/0721-accounts-merge) |
 | [0853-car-fleet](https://github.com/IK10101/DSA-CPP/tree/master/0853-car-fleet) |
+| [0869-reordered-power-of-2](https://github.com/IK10101/DSA-CPP/tree/master/0869-reordered-power-of-2) |
 | [1048-longest-string-chain](https://github.com/IK10101/DSA-CPP/tree/master/1048-longest-string-chain) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/IK10101/DSA-CPP/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/IK10101/DSA-CPP/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -256,6 +257,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/IK10101/DSA-CPP/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/IK10101/DSA-CPP/tree/master/0486-predict-the-winner) |
 | [0836-rectangle-overlap](https://github.com/IK10101/DSA-CPP/tree/master/0836-rectangle-overlap) |
+| [0869-reordered-power-of-2](https://github.com/IK10101/DSA-CPP/tree/master/0869-reordered-power-of-2) |
 | [0877-stone-game](https://github.com/IK10101/DSA-CPP/tree/master/0877-stone-game) |
 | [1352-product-of-the-last-k-numbers](https://github.com/IK10101/DSA-CPP/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/IK10101/DSA-CPP/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -496,6 +498,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [0721-accounts-merge](https://github.com/IK10101/DSA-CPP/tree/master/0721-accounts-merge) |
 | [0740-delete-and-earn](https://github.com/IK10101/DSA-CPP/tree/master/0740-delete-and-earn) |
 | [0763-partition-labels](https://github.com/IK10101/DSA-CPP/tree/master/0763-partition-labels) |
+| [0869-reordered-power-of-2](https://github.com/IK10101/DSA-CPP/tree/master/0869-reordered-power-of-2) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/IK10101/DSA-CPP/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1027-longest-arithmetic-subsequence](https://github.com/IK10101/DSA-CPP/tree/master/1027-longest-arithmetic-subsequence) |
 | [1048-longest-string-chain](https://github.com/IK10101/DSA-CPP/tree/master/1048-longest-string-chain) |
@@ -735,6 +738,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/IK10101/DSA-CPP/tree/master/0204-count-primes) |
+| [0869-reordered-power-of-2](https://github.com/IK10101/DSA-CPP/tree/master/0869-reordered-power-of-2) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/IK10101/DSA-CPP/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Number Theory
 |  |
@@ -757,6 +761,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/IK10101/DSA-CPP/tree/master/0347-top-k-frequent-elements) |
+| [0869-reordered-power-of-2](https://github.com/IK10101/DSA-CPP/tree/master/0869-reordered-power-of-2) |
 | [1267-count-servers-that-communicate](https://github.com/IK10101/DSA-CPP/tree/master/1267-count-servers-that-communicate) |
 ## Ordered Set
 |  |
