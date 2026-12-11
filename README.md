@@ -107,6 +107,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/IK10101/DSA-CPP/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/IK10101/DSA-CPP/tree/master/1707-maximum-xor-with-an-element-from-array) |
 | [1882-process-tasks-using-servers](https://github.com/IK10101/DSA-CPP/tree/master/1882-process-tasks-using-servers) |
+| [1975-maximum-matrix-sum](https://github.com/IK10101/DSA-CPP/tree/master/1975-maximum-matrix-sum) |
 | [2059-minimum-operations-to-convert-number](https://github.com/IK10101/DSA-CPP/tree/master/2059-minimum-operations-to-convert-number) |
 | [2256-minimum-average-difference](https://github.com/IK10101/DSA-CPP/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/IK10101/DSA-CPP/tree/master/2295-replace-elements-in-an-array) |
@@ -467,6 +468,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [1267-count-servers-that-communicate](https://github.com/IK10101/DSA-CPP/tree/master/1267-count-servers-that-communicate) |
 | [1463-cherry-pickup-ii](https://github.com/IK10101/DSA-CPP/tree/master/1463-cherry-pickup-ii) |
 | [1631-path-with-minimum-effort](https://github.com/IK10101/DSA-CPP/tree/master/1631-path-with-minimum-effort) |
+| [1975-maximum-matrix-sum](https://github.com/IK10101/DSA-CPP/tree/master/1975-maximum-matrix-sum) |
 | [3665-twisted-mirror-path-count](https://github.com/IK10101/DSA-CPP/tree/master/3665-twisted-mirror-path-count) |
 ## Greedy
 |  |
@@ -478,6 +480,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/IK10101/DSA-CPP/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0763-partition-labels](https://github.com/IK10101/DSA-CPP/tree/master/0763-partition-labels) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/IK10101/DSA-CPP/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [1975-maximum-matrix-sum](https://github.com/IK10101/DSA-CPP/tree/master/1975-maximum-matrix-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/IK10101/DSA-CPP/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/IK10101/DSA-CPP/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/IK10101/DSA-CPP/tree/master/3946-maximum-number-of-items-from-sale-i) |
