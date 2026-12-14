@@ -33,6 +33,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/IK10101/DSA-CPP/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/IK10101/DSA-CPP/tree/master/0033-search-in-rotated-sorted-array) |
 | [0041-first-missing-positive](https://github.com/IK10101/DSA-CPP/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/IK10101/DSA-CPP/tree/master/0045-jump-game-ii) |
@@ -489,6 +490,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/IK10101/DSA-CPP/tree/master/0001-two-sum) |
 | [0041-first-missing-positive](https://github.com/IK10101/DSA-CPP/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/IK10101/DSA-CPP/tree/master/0049-group-anagrams) |
 | [0126-word-ladder-ii](https://github.com/IK10101/DSA-CPP/tree/master/0126-word-ladder-ii) |
