@@ -127,6 +127,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [3665-twisted-mirror-path-count](https://github.com/IK10101/DSA-CPP/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/IK10101/DSA-CPP/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/IK10101/DSA-CPP/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3899-angles-of-a-triangle](https://github.com/IK10101/DSA-CPP/tree/master/3899-angles-of-a-triangle) |
 | [3934-smallest-unique-subarray](https://github.com/IK10101/DSA-CPP/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/IK10101/DSA-CPP/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/IK10101/DSA-CPP/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -274,6 +275,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/IK10101/DSA-CPP/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/IK10101/DSA-CPP/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/IK10101/DSA-CPP/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3899-angles-of-a-triangle](https://github.com/IK10101/DSA-CPP/tree/master/3899-angles-of-a-triangle) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -668,6 +670,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | ------- |
 | [0836-rectangle-overlap](https://github.com/IK10101/DSA-CPP/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/IK10101/DSA-CPP/tree/master/1401-circle-and-rectangle-overlapping) |
+| [3899-angles-of-a-triangle](https://github.com/IK10101/DSA-CPP/tree/master/3899-angles-of-a-triangle) |
 ## Sliding Window
 |  |
 | ------- |
