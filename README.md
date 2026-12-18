@@ -127,6 +127,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [3665-twisted-mirror-path-count](https://github.com/IK10101/DSA-CPP/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/IK10101/DSA-CPP/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/IK10101/DSA-CPP/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/IK10101/DSA-CPP/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3899-angles-of-a-triangle](https://github.com/IK10101/DSA-CPP/tree/master/3899-angles-of-a-triangle) |
 | [3934-smallest-unique-subarray](https://github.com/IK10101/DSA-CPP/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/IK10101/DSA-CPP/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -138,6 +139,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/IK10101/DSA-CPP/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0215-kth-largest-element-in-an-array](https://github.com/IK10101/DSA-CPP/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/IK10101/DSA-CPP/tree/master/0347-top-k-frequent-elements) |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/IK10101/DSA-CPP/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 ## Sorting
 |  |
 | ------- |
@@ -157,6 +159,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [2567-minimum-score-by-changing-two-elements](https://github.com/IK10101/DSA-CPP/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/IK10101/DSA-CPP/tree/master/2747-count-zero-request-servers) |
 | [3180-maximum-total-reward-using-operations-i](https://github.com/IK10101/DSA-CPP/tree/master/3180-maximum-total-reward-using-operations-i) |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/IK10101/DSA-CPP/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/IK10101/DSA-CPP/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
 |  |
@@ -178,6 +181,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/IK10101/DSA-CPP/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/IK10101/DSA-CPP/tree/master/0347-top-k-frequent-elements) |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/IK10101/DSA-CPP/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 ## Tree
 |  |
 | ------- |
@@ -206,6 +210,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/IK10101/DSA-CPP/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1631-path-with-minimum-effort](https://github.com/IK10101/DSA-CPP/tree/master/1631-path-with-minimum-effort) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/IK10101/DSA-CPP/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/IK10101/DSA-CPP/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3934-smallest-unique-subarray](https://github.com/IK10101/DSA-CPP/tree/master/3934-smallest-unique-subarray) |
 ## Binary Tree
 |  |
