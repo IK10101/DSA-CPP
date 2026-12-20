@@ -111,6 +111,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [1975-maximum-matrix-sum](https://github.com/IK10101/DSA-CPP/tree/master/1975-maximum-matrix-sum) |
 | [1992-find-all-groups-of-farmland](https://github.com/IK10101/DSA-CPP/tree/master/1992-find-all-groups-of-farmland) |
 | [2059-minimum-operations-to-convert-number](https://github.com/IK10101/DSA-CPP/tree/master/2059-minimum-operations-to-convert-number) |
+| [2104-sum-of-subarray-ranges](https://github.com/IK10101/DSA-CPP/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/IK10101/DSA-CPP/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/IK10101/DSA-CPP/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/IK10101/DSA-CPP/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -797,6 +798,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [0316-remove-duplicate-letters](https://github.com/IK10101/DSA-CPP/tree/master/0316-remove-duplicate-letters) |
 | [0739-daily-temperatures](https://github.com/IK10101/DSA-CPP/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/IK10101/DSA-CPP/tree/master/0853-car-fleet) |
+| [2104-sum-of-subarray-ranges](https://github.com/IK10101/DSA-CPP/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/IK10101/DSA-CPP/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Stack
 |  |
@@ -804,6 +806,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [0316-remove-duplicate-letters](https://github.com/IK10101/DSA-CPP/tree/master/0316-remove-duplicate-letters) |
 | [0739-daily-temperatures](https://github.com/IK10101/DSA-CPP/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/IK10101/DSA-CPP/tree/master/0853-car-fleet) |
+| [2104-sum-of-subarray-ranges](https://github.com/IK10101/DSA-CPP/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/IK10101/DSA-CPP/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Queue
 |  |
