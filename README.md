@@ -163,6 +163,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [2567-minimum-score-by-changing-two-elements](https://github.com/IK10101/DSA-CPP/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/IK10101/DSA-CPP/tree/master/2747-count-zero-request-servers) |
 | [3180-maximum-total-reward-using-operations-i](https://github.com/IK10101/DSA-CPP/tree/master/3180-maximum-total-reward-using-operations-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/IK10101/DSA-CPP/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/IK10101/DSA-CPP/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/IK10101/DSA-CPP/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
@@ -505,6 +506,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/IK10101/DSA-CPP/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1975-maximum-matrix-sum](https://github.com/IK10101/DSA-CPP/tree/master/1975-maximum-matrix-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/IK10101/DSA-CPP/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/IK10101/DSA-CPP/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/IK10101/DSA-CPP/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/IK10101/DSA-CPP/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/IK10101/DSA-CPP/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -538,6 +540,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [2747-count-zero-request-servers](https://github.com/IK10101/DSA-CPP/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/IK10101/DSA-CPP/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/IK10101/DSA-CPP/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/IK10101/DSA-CPP/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3934-smallest-unique-subarray](https://github.com/IK10101/DSA-CPP/tree/master/3934-smallest-unique-subarray) |
 ## Graph Coloring
 |  |
@@ -602,6 +605,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/IK10101/DSA-CPP/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/IK10101/DSA-CPP/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3498-reverse-degree-of-a-string](https://github.com/IK10101/DSA-CPP/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/IK10101/DSA-CPP/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/IK10101/DSA-CPP/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bidirectional Search
 |  |
@@ -796,6 +800,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [0347-top-k-frequent-elements](https://github.com/IK10101/DSA-CPP/tree/master/0347-top-k-frequent-elements) |
 | [0869-reordered-power-of-2](https://github.com/IK10101/DSA-CPP/tree/master/0869-reordered-power-of-2) |
 | [1267-count-servers-that-communicate](https://github.com/IK10101/DSA-CPP/tree/master/1267-count-servers-that-communicate) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/IK10101/DSA-CPP/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Ordered Set
 |  |
 | ------- |
