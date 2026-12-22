@@ -109,6 +109,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/IK10101/DSA-CPP/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/IK10101/DSA-CPP/tree/master/1707-maximum-xor-with-an-element-from-array) |
 | [1882-process-tasks-using-servers](https://github.com/IK10101/DSA-CPP/tree/master/1882-process-tasks-using-servers) |
+| [1898-maximum-number-of-removable-characters](https://github.com/IK10101/DSA-CPP/tree/master/1898-maximum-number-of-removable-characters) |
 | [1975-maximum-matrix-sum](https://github.com/IK10101/DSA-CPP/tree/master/1975-maximum-matrix-sum) |
 | [1992-find-all-groups-of-farmland](https://github.com/IK10101/DSA-CPP/tree/master/1992-find-all-groups-of-farmland) |
 | [2059-minimum-operations-to-convert-number](https://github.com/IK10101/DSA-CPP/tree/master/2059-minimum-operations-to-convert-number) |
@@ -213,6 +214,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/IK10101/DSA-CPP/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1631-path-with-minimum-effort](https://github.com/IK10101/DSA-CPP/tree/master/1631-path-with-minimum-effort) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/IK10101/DSA-CPP/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1898-maximum-number-of-removable-characters](https://github.com/IK10101/DSA-CPP/tree/master/1898-maximum-number-of-removable-characters) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/IK10101/DSA-CPP/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3934-smallest-unique-subarray](https://github.com/IK10101/DSA-CPP/tree/master/3934-smallest-unique-subarray) |
 ## Binary Tree
@@ -243,6 +245,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [0881-boats-to-save-people](https://github.com/IK10101/DSA-CPP/tree/master/0881-boats-to-save-people) |
 | [1048-longest-string-chain](https://github.com/IK10101/DSA-CPP/tree/master/1048-longest-string-chain) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/IK10101/DSA-CPP/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1898-maximum-number-of-removable-characters](https://github.com/IK10101/DSA-CPP/tree/master/1898-maximum-number-of-removable-characters) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/IK10101/DSA-CPP/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/IK10101/DSA-CPP/tree/master/3884-first-matching-character-from-both-ends) |
 ## Prefix Sum
@@ -592,6 +595,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [1143-longest-common-subsequence](https://github.com/IK10101/DSA-CPP/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/IK10101/DSA-CPP/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/IK10101/DSA-CPP/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [1898-maximum-number-of-removable-characters](https://github.com/IK10101/DSA-CPP/tree/master/1898-maximum-number-of-removable-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/IK10101/DSA-CPP/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/IK10101/DSA-CPP/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/IK10101/DSA-CPP/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
