@@ -122,6 +122,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [3180-maximum-total-reward-using-operations-i](https://github.com/IK10101/DSA-CPP/tree/master/3180-maximum-total-reward-using-operations-i) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/IK10101/DSA-CPP/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii](https://github.com/IK10101/DSA-CPP/tree/master/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii) |
+| [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/IK10101/DSA-CPP/tree/master/3229-minimum-operations-to-make-array-equal-to-target) |
 | [3290-maximum-multiplication-score](https://github.com/IK10101/DSA-CPP/tree/master/3290-maximum-multiplication-score) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/IK10101/DSA-CPP/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/IK10101/DSA-CPP/tree/master/3364-minimum-positive-sum-subarray) |
@@ -356,6 +357,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/IK10101/DSA-CPP/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3180-maximum-total-reward-using-operations-i](https://github.com/IK10101/DSA-CPP/tree/master/3180-maximum-total-reward-using-operations-i) |
 | [3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii](https://github.com/IK10101/DSA-CPP/tree/master/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii) |
+| [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/IK10101/DSA-CPP/tree/master/3229-minimum-operations-to-make-array-equal-to-target) |
 | [3290-maximum-multiplication-score](https://github.com/IK10101/DSA-CPP/tree/master/3290-maximum-multiplication-score) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/IK10101/DSA-CPP/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/IK10101/DSA-CPP/tree/master/3524-find-x-value-of-array-i) |
@@ -514,6 +516,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [1975-maximum-matrix-sum](https://github.com/IK10101/DSA-CPP/tree/master/1975-maximum-matrix-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/IK10101/DSA-CPP/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii](https://github.com/IK10101/DSA-CPP/tree/master/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii) |
+| [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/IK10101/DSA-CPP/tree/master/3229-minimum-operations-to-make-array-equal-to-target) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/IK10101/DSA-CPP/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/IK10101/DSA-CPP/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/IK10101/DSA-CPP/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -823,6 +826,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [0853-car-fleet](https://github.com/IK10101/DSA-CPP/tree/master/0853-car-fleet) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/IK10101/DSA-CPP/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/IK10101/DSA-CPP/tree/master/2104-sum-of-subarray-ranges) |
+| [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/IK10101/DSA-CPP/tree/master/3229-minimum-operations-to-make-array-equal-to-target) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/IK10101/DSA-CPP/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Stack
 |  |
@@ -832,6 +836,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [0853-car-fleet](https://github.com/IK10101/DSA-CPP/tree/master/0853-car-fleet) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/IK10101/DSA-CPP/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/IK10101/DSA-CPP/tree/master/2104-sum-of-subarray-ranges) |
+| [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/IK10101/DSA-CPP/tree/master/3229-minimum-operations-to-make-array-equal-to-target) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/IK10101/DSA-CPP/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Queue
 |  |
