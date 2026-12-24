@@ -102,6 +102,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [1463-cherry-pickup-ii](https://github.com/IK10101/DSA-CPP/tree/master/1463-cherry-pickup-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/IK10101/DSA-CPP/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/IK10101/DSA-CPP/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/IK10101/DSA-CPP/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/IK10101/DSA-CPP/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1584-min-cost-to-connect-all-points](https://github.com/IK10101/DSA-CPP/tree/master/1584-min-cost-to-connect-all-points) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/IK10101/DSA-CPP/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -349,6 +350,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [1463-cherry-pickup-ii](https://github.com/IK10101/DSA-CPP/tree/master/1463-cherry-pickup-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/IK10101/DSA-CPP/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/IK10101/DSA-CPP/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/IK10101/DSA-CPP/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/IK10101/DSA-CPP/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/IK10101/DSA-CPP/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/IK10101/DSA-CPP/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -508,6 +510,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [0763-partition-labels](https://github.com/IK10101/DSA-CPP/tree/master/0763-partition-labels) |
 | [0881-boats-to-save-people](https://github.com/IK10101/DSA-CPP/tree/master/0881-boats-to-save-people) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/IK10101/DSA-CPP/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/IK10101/DSA-CPP/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1975-maximum-matrix-sum](https://github.com/IK10101/DSA-CPP/tree/master/1975-maximum-matrix-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/IK10101/DSA-CPP/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii](https://github.com/IK10101/DSA-CPP/tree/master/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii) |
@@ -818,6 +821,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [0316-remove-duplicate-letters](https://github.com/IK10101/DSA-CPP/tree/master/0316-remove-duplicate-letters) |
 | [0739-daily-temperatures](https://github.com/IK10101/DSA-CPP/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/IK10101/DSA-CPP/tree/master/0853-car-fleet) |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/IK10101/DSA-CPP/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/IK10101/DSA-CPP/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/IK10101/DSA-CPP/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Stack
@@ -826,6 +830,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [0316-remove-duplicate-letters](https://github.com/IK10101/DSA-CPP/tree/master/0316-remove-duplicate-letters) |
 | [0739-daily-temperatures](https://github.com/IK10101/DSA-CPP/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/IK10101/DSA-CPP/tree/master/0853-car-fleet) |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/IK10101/DSA-CPP/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/IK10101/DSA-CPP/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/IK10101/DSA-CPP/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Queue
