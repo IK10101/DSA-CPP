@@ -136,6 +136,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [3693-climbing-stairs-ii](https://github.com/IK10101/DSA-CPP/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/IK10101/DSA-CPP/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/IK10101/DSA-CPP/tree/master/3759-count-elements-with-at-least-k-greater-values) |
+| [3842-toggle-light-bulbs](https://github.com/IK10101/DSA-CPP/tree/master/3842-toggle-light-bulbs) |
 | [3899-angles-of-a-triangle](https://github.com/IK10101/DSA-CPP/tree/master/3899-angles-of-a-triangle) |
 | [3934-smallest-unique-subarray](https://github.com/IK10101/DSA-CPP/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/IK10101/DSA-CPP/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -170,6 +171,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [3180-maximum-total-reward-using-operations-i](https://github.com/IK10101/DSA-CPP/tree/master/3180-maximum-total-reward-using-operations-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/IK10101/DSA-CPP/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/IK10101/DSA-CPP/tree/master/3759-count-elements-with-at-least-k-greater-values) |
+| [3842-toggle-light-bulbs](https://github.com/IK10101/DSA-CPP/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/IK10101/DSA-CPP/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
 |  |
@@ -555,6 +557,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [3331-find-subtree-sizes-after-changes](https://github.com/IK10101/DSA-CPP/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/IK10101/DSA-CPP/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/IK10101/DSA-CPP/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/IK10101/DSA-CPP/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/IK10101/DSA-CPP/tree/master/3934-smallest-unique-subarray) |
 ## Graph Coloring
 |  |
@@ -723,6 +726,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [2295-replace-elements-in-an-array](https://github.com/IK10101/DSA-CPP/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/IK10101/DSA-CPP/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/IK10101/DSA-CPP/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/IK10101/DSA-CPP/tree/master/3842-toggle-light-bulbs) |
 ## Knapsack Problem
 |  |
 | ------- |
