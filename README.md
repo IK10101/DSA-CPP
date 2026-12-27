@@ -296,6 +296,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/IK10101/DSA-CPP/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/IK10101/DSA-CPP/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/IK10101/DSA-CPP/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/IK10101/DSA-CPP/tree/master/3894-traffic-signal-color) |
 | [3899-angles-of-a-triangle](https://github.com/IK10101/DSA-CPP/tree/master/3899-angles-of-a-triangle) |
 ## Dynamic Programming
 |  |
@@ -624,6 +625,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [3498-reverse-degree-of-a-string](https://github.com/IK10101/DSA-CPP/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/IK10101/DSA-CPP/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/IK10101/DSA-CPP/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/IK10101/DSA-CPP/tree/master/3894-traffic-signal-color) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -727,6 +729,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [3360-stone-removal-game](https://github.com/IK10101/DSA-CPP/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/IK10101/DSA-CPP/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/IK10101/DSA-CPP/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/IK10101/DSA-CPP/tree/master/3894-traffic-signal-color) |
 ## Knapsack Problem
 |  |
 | ------- |
