@@ -141,6 +141,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [3934-smallest-unique-subarray](https://github.com/IK10101/DSA-CPP/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/IK10101/DSA-CPP/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/IK10101/DSA-CPP/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/IK10101/DSA-CPP/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -268,6 +269,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [2256-minimum-average-difference](https://github.com/IK10101/DSA-CPP/tree/master/2256-minimum-average-difference) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/IK10101/DSA-CPP/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/IK10101/DSA-CPP/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/IK10101/DSA-CPP/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Math
 |  |
 | ------- |
