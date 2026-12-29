@@ -137,6 +137,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/IK10101/DSA-CPP/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/IK10101/DSA-CPP/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3842-toggle-light-bulbs](https://github.com/IK10101/DSA-CPP/tree/master/3842-toggle-light-bulbs) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/IK10101/DSA-CPP/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3899-angles-of-a-triangle](https://github.com/IK10101/DSA-CPP/tree/master/3899-angles-of-a-triangle) |
 | [3934-smallest-unique-subarray](https://github.com/IK10101/DSA-CPP/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/IK10101/DSA-CPP/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -173,6 +174,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/IK10101/DSA-CPP/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/IK10101/DSA-CPP/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3842-toggle-light-bulbs](https://github.com/IK10101/DSA-CPP/tree/master/3842-toggle-light-bulbs) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/IK10101/DSA-CPP/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/IK10101/DSA-CPP/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
 |  |
@@ -225,6 +227,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/IK10101/DSA-CPP/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1898-maximum-number-of-removable-characters](https://github.com/IK10101/DSA-CPP/tree/master/1898-maximum-number-of-removable-characters) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/IK10101/DSA-CPP/tree/master/3759-count-elements-with-at-least-k-greater-values) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/IK10101/DSA-CPP/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3934-smallest-unique-subarray](https://github.com/IK10101/DSA-CPP/tree/master/3934-smallest-unique-subarray) |
 ## Binary Tree
 |  |
@@ -257,6 +260,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [1898-maximum-number-of-removable-characters](https://github.com/IK10101/DSA-CPP/tree/master/1898-maximum-number-of-removable-characters) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/IK10101/DSA-CPP/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/IK10101/DSA-CPP/tree/master/3884-first-matching-character-from-both-ends) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/IK10101/DSA-CPP/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -299,6 +303,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/IK10101/DSA-CPP/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/IK10101/DSA-CPP/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3894-traffic-signal-color](https://github.com/IK10101/DSA-CPP/tree/master/3894-traffic-signal-color) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/IK10101/DSA-CPP/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3899-angles-of-a-triangle](https://github.com/IK10101/DSA-CPP/tree/master/3899-angles-of-a-triangle) |
 ## Dynamic Programming
 |  |
@@ -807,6 +812,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | ------- |
 | [0204-count-primes](https://github.com/IK10101/DSA-CPP/tree/master/0204-count-primes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/IK10101/DSA-CPP/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/IK10101/DSA-CPP/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 ## Primality Test
 |  |
 | ------- |
