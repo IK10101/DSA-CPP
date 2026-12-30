@@ -132,6 +132,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/IK10101/DSA-CPP/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/IK10101/DSA-CPP/tree/master/3524-find-x-value-of-array-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/IK10101/DSA-CPP/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/IK10101/DSA-CPP/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 | [3665-twisted-mirror-path-count](https://github.com/IK10101/DSA-CPP/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/IK10101/DSA-CPP/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/IK10101/DSA-CPP/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -273,6 +274,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [2256-minimum-average-difference](https://github.com/IK10101/DSA-CPP/tree/master/2256-minimum-average-difference) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/IK10101/DSA-CPP/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/IK10101/DSA-CPP/tree/master/3364-minimum-positive-sum-subarray) |
+| [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/IK10101/DSA-CPP/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/IK10101/DSA-CPP/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Math
 |  |
@@ -372,6 +374,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [3290-maximum-multiplication-score](https://github.com/IK10101/DSA-CPP/tree/master/3290-maximum-multiplication-score) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/IK10101/DSA-CPP/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/IK10101/DSA-CPP/tree/master/3524-find-x-value-of-array-i) |
+| [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/IK10101/DSA-CPP/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 | [3665-twisted-mirror-path-count](https://github.com/IK10101/DSA-CPP/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/IK10101/DSA-CPP/tree/master/3693-climbing-stairs-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/IK10101/DSA-CPP/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -727,6 +730,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [3411-maximum-subarray-with-equal-products](https://github.com/IK10101/DSA-CPP/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/IK10101/DSA-CPP/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/IK10101/DSA-CPP/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/IK10101/DSA-CPP/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 ## Simulation
 |  |
 | ------- |
@@ -861,10 +865,12 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | ------- |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/IK10101/DSA-CPP/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/IK10101/DSA-CPP/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/IK10101/DSA-CPP/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 ## Monotonic Queue
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/IK10101/DSA-CPP/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/IK10101/DSA-CPP/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 ## Bucket Sort
 |  |
 | ------- |
