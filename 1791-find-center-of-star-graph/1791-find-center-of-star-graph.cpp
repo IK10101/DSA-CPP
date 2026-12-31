@@ -1,19 +1,13 @@
 class Solution {
 public:
     int findCenter(vector<vector<int>>& edges) {
-        unordered_map<int,int> deg;
-        for (vector<int> e : edges){
-            deg[e[0]]++;
-            deg[e[1]]++;
-        }
+        vector<int> e1 = edges[0];
+        vector<int> e2 = edges[1];
 
-        for (pair<int,int> node : deg){
-            int no = node.first;
-            int nodeg = node.second;
-            if(nodeg==edges.size()){
-                return no;
-            }
+        if (e1[0] == e2[0] || e1[0] == e2[1]) {
+            return e1[0];
+        } else {
+            return e1[1];
         }
-        return -1;
     }
 };
