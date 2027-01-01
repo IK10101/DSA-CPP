@@ -219,6 +219,7 @@ This repository contains my Data Structures and Algorithms practice in C++.
 | [0096-unique-binary-search-trees](https://github.com/IK10101/DSA-CPP/tree/master/0096-unique-binary-search-trees) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/IK10101/DSA-CPP/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0209-minimum-size-subarray-sum](https://github.com/IK10101/DSA-CPP/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/IK10101/DSA-CPP/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/IK10101/DSA-CPP/tree/master/0300-longest-increasing-subsequence) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/IK10101/DSA-CPP/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1027-longest-arithmetic-subsequence](https://github.com/IK10101/DSA-CPP/tree/master/1027-longest-arithmetic-subsequence) |
@@ -892,4 +893,8 @@ This repository contains my Data Structures and Algorithms practice in C++.
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/IK10101/DSA-CPP/tree/master/0881-boats-to-save-people) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/IK10101/DSA-CPP/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
